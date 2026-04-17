@@ -1,6 +1,8 @@
 # Real-Time Object Detection & Tracking
 
-![Python](https://img.shields.io/badge/Python-3.11+-blue) ![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-purple) ![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red) ![License](https://img.shields.io/badge/License-MIT-green)
+[![Open in HF Spaces](https://img.shields.io/badge/🤗%20HuggingFace-Live%20Demo-yellow)](https://huggingface.co/spaces/Reethika30/yolo-detect-track) ![Python](https://img.shields.io/badge/Python-3.11+-blue) ![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-purple) ![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red) ![License](https://img.shields.io/badge/License-MIT-green)
+
+🚀 **Live Demo:** https://huggingface.co/spaces/Reethika30/yolo-detect-track
 
 Streamlit application for real-time object detection and multi-object tracking using **YOLOv8** and **ByteTrack**. Supports image uploads, video processing, and webcam snapshots, with per-class analytics and downloadable detection logs.
 
